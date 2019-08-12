@@ -27,6 +27,8 @@ namespace SurveyDemoApp.Migrations
 
                     b.Property<DateTime>("AskingDate");
 
+                    b.Property<int>("QuestionNo");
+
                     b.Property<string>("QuestionText");
 
                     b.HasKey("Id");
