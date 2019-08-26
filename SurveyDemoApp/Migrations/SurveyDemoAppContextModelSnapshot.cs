@@ -53,6 +53,22 @@ namespace SurveyDemoApp.Migrations
                     b.ToTable("Submission");
                 });
 
+            modelBuilder.Entity("SurveyDemoApp.Models.Survey", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasAnnotation("SqlServer:ValueGenerationStrategy", SqlServerValueGenerationStrategy.IdentityColumn);
+
+                    b.Property<string>("QuestionIdsForDB")
+                        .IsRequired();
+
+                    b.Property<int>("Title");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Survey");
+                });
+
             modelBuilder.Entity("SurveyDemoApp.Models.User", b =>
                 {
                     b.Property<int>("Id")
