@@ -62,7 +62,7 @@ namespace SurveyDemoApp.Migrations
                     b.Property<string>("QuestionIdsForDB")
                         .IsRequired();
 
-                    b.Property<int>("Title");
+                    b.Property<string>("Title");
 
                     b.HasKey("Id");
 
