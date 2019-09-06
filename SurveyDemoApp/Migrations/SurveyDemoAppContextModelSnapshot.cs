@@ -48,6 +48,8 @@ namespace SurveyDemoApp.Migrations
 
                     b.Property<int>("QuestionId");
 
+                    b.Property<int>("SurveyId");
+
                     b.HasKey("Id");
 
                     b.ToTable("Submission");
@@ -67,21 +69,6 @@ namespace SurveyDemoApp.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Survey");
-                });
-
-            modelBuilder.Entity("SurveyDemoApp.Models.User", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasAnnotation("SqlServer:ValueGenerationStrategy", SqlServerValueGenerationStrategy.IdentityColumn);
-
-                    b.Property<string>("Name");
-
-                    b.Property<DateTime>("StartDate");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("User");
                 });
 #pragma warning restore 612, 618
         }
